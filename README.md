@@ -2,9 +2,11 @@
 
 ## About This Repository
 
-This repository contains a collection of Machine Learning and Data Science projects developed using Python. These projects demonstrate practical applications of machine learning algorithms, data preprocessing, exploratory data analysis, regression, classification, and Natural Language Processing.
+This repository showcases a collection of Machine Learning and Data Science projects developed using Python.
 
-The objective is to explore real-world datasets, build predictive models, evaluate their performance, and understand how machine learning techniques can solve different problems.
+The projects demonstrate practical applications of data preprocessing, Exploratory Data Analysis (EDA), classification, regression, predictive modelling, and Natural Language Processing (NLP).
+
+The objective is to explore datasets, develop machine learning models, evaluate their performance, and apply data science techniques to solve practical problems.
 
 ## Projects
 
@@ -28,9 +30,8 @@ Develop machine learning classification models to predict iris flower species ba
 - Logistic Regression
 - Decision Tree Classifier
 
-**Key Implementations:**
-- Data loading and exploration
-- Data preprocessing
+**Implementation:**
+- Dataset exploration and preprocessing
 - Feature scaling using StandardScaler
 - Train-test splitting
 - Model training and prediction
@@ -48,7 +49,7 @@ Develop machine learning classification models to predict iris flower species ba
 **Objective:**  
 Develop a machine learning regression model to predict house prices using available housing features.
 
-**Key Implementations:**
+**Implementation:**
 - Dataset loading and inspection
 - Data cleaning and preprocessing
 - Handling missing values
@@ -68,7 +69,7 @@ Develop a machine learning regression model to predict house prices using availa
 ### 3. NLP Sentiment Classification
 
 **Objective:**  
-Build a Natural Language Processing model to classify customer reviews into positive and negative sentiments.
+Develop a Natural Language Processing model to classify customer reviews into positive and negative sentiments.
 
 **Dataset:** NLTK Movie Reviews Dataset
 
@@ -76,7 +77,7 @@ Build a Natural Language Processing model to classify customer reviews into posi
 - Multinomial Naive Bayes
 - Logistic Regression
 
-**Key Implementations:**
+**Implementation:**
 - Text preprocessing and cleaning
 - Tokenization
 - Stopword removal
@@ -106,9 +107,10 @@ Build a Natural Language Processing model to classify customer reviews into posi
 ## Repository Structure
 
 ```text
-Machine-Learning-Data-Science-Projects/
+Machine_Learning_and_Data_Science_Project/
 │
 ├── README.md
+├── requirements.txt
 ├── House Prediction.ipynb
 ├── Multi Class Benchmark.ipynb
 └── NLP.ipynb
@@ -119,11 +121,33 @@ Machine-Learning-Data-Science-Projects/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/aishwarya-sudo1905/Machine_Learning_and_Data_Science_Project.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd Machine_Learning_and_Data_Science_Project
+```
+
+### 3. Install Required Libraries
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Launch Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
+Open the required notebook and execute the cells.
+
 ## Key Learnings
 
 - Python programming for Data Science
-- Data preprocessing and cleaning
+- Data cleaning and preprocessing
 - Exploratory Data Analysis
 - Classification and regression techniques
 - Natural Language Processing
@@ -137,5 +161,5 @@ git clone YOUR_REPOSITORY_URL
 **Aishwarya**  
 B.E. – Artificial Intelligence and Machine Learning
 
-- GitHub: [aishwarya-sudo1905](https://github.com/aishwarya-sudo1905)
-- LinkedIn: [aish-ml-engineer](https://www.linkedin.com/in/aish-ml-engineer)
+- GitHub: https://github.com/aishwarya-sudo1905
+- LinkedIn: https://www.linkedin.com/in/aish-ml-engineer
