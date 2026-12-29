@@ -114,6 +114,12 @@ Machine-Learning-Data-Science-Projects/
 └── NLP.ipynb
 ```
 
+## Installation & Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_REPOSITORY_URL
 ## Key Learnings
 
 - Python programming for Data Science
