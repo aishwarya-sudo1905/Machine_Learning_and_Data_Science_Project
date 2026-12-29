@@ -1,17 +1,17 @@
-# Datheon – Machine Learning & Data Science Internship
+# Machine Learning & Data Science Projects
 
-## About the Internship
+## About This Repository
 
-This repository contains three machine learning and data science projects completed as part of the **Datheon Machine Learning & Data Science Internship**.
+This repository contains a collection of Machine Learning and Data Science projects developed using Python. These projects demonstrate practical applications of machine learning algorithms, data preprocessing, exploratory data analysis, regression, classification, and Natural Language Processing.
 
-The objective of these projects is to gain practical experience in Python programming, data preprocessing, exploratory data analysis, machine learning model development, and performance evaluation.
+The objective is to explore real-world datasets, build predictive models, evaluate their performance, and understand how machine learning techniques can solve different problems.
 
-## Projects Completed
+## Projects
 
 ### 1. Iris Flower Classification
 
 **Objective:**  
-Build machine learning classification models to predict the species of an iris flower using its physical measurements.
+Develop machine learning classification models to predict iris flower species based on their physical measurements.
 
 **Dataset Features:**
 - Sepal Length
@@ -24,26 +24,18 @@ Build machine learning classification models to predict the species of an iris f
 - Versicolor
 - Virginica
 
-**Technologies Used:**
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-
 **Algorithms Used:**
 - Logistic Regression
 - Decision Tree Classifier
 
-**Key Steps:**
-- Dataset loading and exploration
+**Key Implementations:**
+- Data loading and exploration
 - Data preprocessing
-- StandardScaler for feature scaling
-- 80/20 train-test splitting
-- Classification model training
+- Feature scaling using StandardScaler
+- Train-test splitting
+- Model training and prediction
 - Accuracy, Precision, Recall and F1-score evaluation
-- Confusion matrix heatmaps
+- Confusion matrix visualization
 - Decision Tree visualization
 - Decision boundary visualization
 
@@ -54,17 +46,9 @@ Build machine learning classification models to predict the species of an iris f
 ### 2. House Price Prediction
 
 **Objective:**  
-Develop a machine learning regression model to predict house prices based on available housing features.
+Develop a machine learning regression model to predict house prices using available housing features.
 
-**Technologies Used:**
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-
-**Key Steps:**
+**Key Implementations:**
 - Dataset loading and inspection
 - Data cleaning and preprocessing
 - Handling missing values
@@ -73,32 +57,31 @@ Develop a machine learning regression model to predict house prices based on ava
 - Regression model training
 - Model performance evaluation
 
+**Technologies Used:**
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
 ### 3. NLP Sentiment Classification
 
 **Objective:**  
-Develop a Natural Language Processing model to classify customer reviews into positive and negative sentiments.
+Build a Natural Language Processing model to classify customer reviews into positive and negative sentiments.
 
 **Dataset:** NLTK Movie Reviews Dataset
-
-**Technologies Used:**
-- Python
-- NLTK
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib
-- Seaborn
 
 **Algorithms Used:**
 - Multinomial Naive Bayes
 - Logistic Regression
 
-**Key Steps:**
+**Key Implementations:**
 - Text preprocessing and cleaning
 - Tokenization
 - Stopword removal
 - TF-IDF feature extraction
-- Model training
+- Model training and prediction
 - Model evaluation
 - Confusion matrix and classification report
 - Interactive sentiment prediction
@@ -106,7 +89,7 @@ Develop a Natural Language Processing model to classify customer reviews into po
 **Best Model:** Logistic Regression  
 **Test Accuracy:** 87%
 
-*Note: This implementation supports binary sentiment classification (Positive and Negative).*
+*Note: This project supports binary sentiment classification (Positive and Negative).*
 
 ## Technologies & Tools
 
@@ -123,7 +106,7 @@ Develop a Natural Language Processing model to classify customer reviews into po
 ## Repository Structure
 
 ```text
-Datheon_Machine_Learning_and_Data_Science_Internship/
+Machine-Learning-Data-Science-Projects/
 │
 ├── README.md
 ├── House Prediction.ipynb
@@ -133,31 +116,20 @@ Datheon_Machine_Learning_and_Data_Science_Internship/
 
 ## Key Learnings
 
-- Python programming for data science.
-- Data cleaning and preprocessing.
-- Exploratory Data Analysis.
-- Classification and regression algorithms.
-- Natural Language Processing.
-- TF-IDF feature extraction.
-- Machine learning model evaluation.
-- Data visualization and performance analysis.
-
-## Internship Details
-
-**Organization:** Datheon  
-**Program:** Machine Learning & Data Science Internship  
-**Duration:** 4 Weeks  
-**Status:** In Progress – Project Submission
-
-## Acknowledgement
-
-I sincerely thank Datheon for providing this opportunity to gain practical knowledge and hands-on experience in Machine Learning and Data Science.
+- Python programming for Data Science
+- Data preprocessing and cleaning
+- Exploratory Data Analysis
+- Classification and regression techniques
+- Natural Language Processing
+- TF-IDF feature extraction
+- Machine learning model evaluation
+- Data visualization
+- Predictive model development
 
 ## Author
 
 **Aishwarya**  
 B.E. – Artificial Intelligence and Machine Learning
 
-**GitHub:** [aishwarya-sudo1905](https://github.com/aishwarya-sudo1905)
-
-**LinkedIn:** [aish-ml-engineer](https://www.linkedin.com/in/aish-ml-engineer)
+- GitHub: [aishwarya-sudo1905](https://github.com/aishwarya-sudo1905)
+- LinkedIn: [aish-ml-engineer](https://www.linkedin.com/in/aish-ml-engineer)
